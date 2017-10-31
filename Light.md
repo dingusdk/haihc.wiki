@@ -1,5 +1,3 @@
-# Light
-
 To configure light insert this section:
 
     light:
