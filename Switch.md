@@ -1,5 +1,3 @@
-## Switch
-
 To configure switches insert this section:
 
     switch:
