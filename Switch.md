@@ -4,6 +4,12 @@ To configure switches insert this section:
       - platform: ihc
         autosetup: True
 
+The following products will be recognized from the ihc project and autosetup is on:
+
+* Wireless plug outlet
+* Wireless relay
+* Dataline plug outlet
+
 To manually add ihc resources do:
 
     switch:
