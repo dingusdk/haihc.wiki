@@ -4,7 +4,13 @@ To configure binary sensors insert this section:
       - platform: ihc
         autosetup: True
 
-The autosetuo should find Pit sensors and magnet contacts. if you want to add something manually do it like this:
+When autosetup is not the following products will be found in the ihc project:
+
+* Dataline magnet contacts
+* Dataline Pir sensors
+* Dataline Pir sensors with twilight detection
+
+If you want to add something manually do it like this:
 
     binary_sensor:
       - platform: ihc
