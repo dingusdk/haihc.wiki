@@ -13,7 +13,7 @@ Configuration.yaml
 
 url,username and password are the connection for your ihc controller.
 
-When “info” if True each device will have 3 properties: ihcid, ihcname and ihcnote, these are the value from the ihc project. You can see the properties at the bottom when you click the device in Home Assistant  – see image:
+When “info” is True each device will have 3 properties: ihcid, ihcname and ihcnote, these are the value from the ihc project. You can see the properties at the bottom when you click the device in Home Assistant  – see image:
 
 ![IHC info](https://www.dingus.dk/wp-content/uploads/2017/09/img_59cfa8efcc07e.png)
 
