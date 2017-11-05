@@ -5,3 +5,5 @@
 [Switch](https://github.com/dingusdk/haihc/wiki/Switch)
 
 [Binary Sensor](https://github.com/dingusdk/haihc/wiki/Binary-sensor)
+
+[Sensor](https://github.com/dingusdk/haihc/wiki/Sensor)
