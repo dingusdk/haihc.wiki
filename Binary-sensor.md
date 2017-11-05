@@ -27,4 +27,3 @@ The resource id should be a boolean resource. You can skip the inverting if you 
 
 [Home Assistant binary sensor](https://home-assistant.io/components/binary_sensor/)
 
-If you only want to specify the name - you can like do the other components id: name
