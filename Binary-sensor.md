@@ -9,6 +9,11 @@ When autosetup is not the following products will be found in the ihc project:
 * Dataline magnet contacts
 * Dataline Pir sensors
 * Dataline Pir sensors with twilight detection
+* Dataline Pir alarm sensor
+* Dataline smoke detector
+* Dataline gas detector
+* Dataline light sensor
+
 
 If you want to add something manually do it like this:
 
