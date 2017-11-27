@@ -1,10 +1,11 @@
-To configure switches insert this section:
+To configure IHC switches insert this section:
 
+```yaml
     switch:
       - platform: ihc
         autosetup: True
-
-The following products will be recognized from the ihc project and autosetup is on:
+```
+The following products will be recognized from the ihc project if autosetup is enabled:
 
 * Wireless plug outlet
 * Wireless relay
@@ -12,11 +13,12 @@ The following products will be recognized from the ihc project and autosetup is 
 
 To manually add ihc resources do:
 
+```yaml
     switch:
       - platform: ihc
         autosetup: True
         ids:
           12345: myswitch
           ....
-
+```
 The resource id should be a boolean resource. (On/Off)
