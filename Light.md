@@ -1,8 +1,10 @@
 To configure light insert this section:
 
-    light:
-      - platform: ihc
-        autosetup: True
+```yaml
+light:
+  - platform: ihc
+    autosetup: True
+```
 
 autosetup: True will scan the ihc project and insert all products recognized as lights. The following products will be recognized:
 * Wireless lamp outlet dimmer
@@ -14,12 +16,14 @@ autosetup: True will scan the ihc project and insert all products recognized as 
 
  If you want to manually add ihc resources – add the ids like this:
 
-    light:
-      - platform: ihc
-        autosetup: True
-        ids:
-          12345: tablelight
-          12346: anotherlight
-          ...
+```yaml
+light:
+  - platform: ihc
+    autosetup: True
+    ids:
+      12345: tablelight
+      12346: anotherlight
+      ...
+```yaml
 
 In this example 12345 is ihc resource id and “tablelight” is the name it will have in HA. The ihc resource id can be a light level for dimmers or an boolean output of a relay. 
