@@ -24,6 +24,6 @@ light:
       12345: tablelight
       12346: anotherlight
       ...
-```yaml
+```
 
 In this example 12345 is ihc resource id and “tablelight” is the name it will have in HA. The ihc resource id can be a light level for dimmers or an boolean output of a relay. 
