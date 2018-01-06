@@ -1,4 +1,4 @@
-Before you can use the IHC Binary Sensor platform, you must setup the [IHC Component](../ihc/)
+Before you can use the IHC Binary Sensor platform, you must setup the [IHC Component](https://github.com/dingusdk/haihc/wiki/Configuration)
 
 To configure IHC Binary Sensors insert this section in your configuration:
 
