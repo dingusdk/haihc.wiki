@@ -1,4 +1,4 @@
-Before you can use the IHC Light platform, you must setup the [IHC Component](../ihc/)
+Before you can use the IHC Light platform, you must setup the [IHC Component](https://github.com/dingusdk/haihc/wiki/Configuration)
 
 To configure light insert this section in your configuration:
 
