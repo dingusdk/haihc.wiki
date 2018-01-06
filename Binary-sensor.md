@@ -1,10 +1,12 @@
-To configure binary sensors insert this section:
+Before you can use the IHC Binary Sensor platform, you must setup the [IHC Component](../ihc/)
+
+To configure IHC Binary Sensors insert this section in your configuration:
 
 ```yaml
 # Example configuration.yaml entry
 binary_sensor:
   - platform: ihc
-    autosetup: True
+    auto_setup: True
 ```
 
 When autosetup is enabled the following products will be found in the ihc project:
@@ -17,23 +19,32 @@ When autosetup is enabled the following products will be found in the ihc projec
 * Dataline gas detector
 * Dataline light sensor
 
-
 If you want to add something manually do it like this:
 
 ```yaml
 binary_sensor:
   - platform: ihc
-    autosetup: True
-    ids:
-      12345: 
+    auto_setup: True
+    binary_sensors:
+      - id: 12345: 
         name: mysensor
         type: opening
         inverting: True
-      12346:
-            ...
+      - id: 12346
+           ...
 ```
 
-The resource id should be a boolean resource. You can skip the inverting if you do not want to invert it (or set it to False). The different kind of sensor types can be found here at the HA site:
+Configuration variables:
+- **auto_setup** (*Optional*): True to have IHC products auto setup.
+- **binary_sensors** (*Optional*): List of binary sensors to setup manually.
+- **id** (*Required*): The IHC resource id.
+- **inverting** (*Optional*): If True the sensor will be inverted. Default False.
+- **name** (*Optional*): The name of the component.
+- **type** (*Optional*): The binary sensor type. See [Home Assistant binary sensor](../binary_sensor/) for available types.
+
+The resource id should be an id of a boolean resource.
+
+ The different kind of sensor types can be found here at the HA site:
 
 [Home Assistant binary sensor](https://home-assistant.io/components/binary_sensor/)
 
