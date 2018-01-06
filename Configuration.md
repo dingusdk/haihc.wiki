@@ -1,7 +1,7 @@
 First you must configure the IHC platform using the connect information for your IHC controller. 
 After this you can configure the individual components. See the page for each component.
 
-## IHC platform setup
+## IHC component setup
 
 Configuration.yaml
 
